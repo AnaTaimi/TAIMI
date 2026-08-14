@@ -1,29 +1,67 @@
-# Welcome to your Lovable project
+# Taimi — CRM de Viagens
 
-This project was built with [Lovable](https://lovable.dev).
+Painel CRM para gestão de leads da Taimi Viagens: fila de atendimento, dashboard, importação, resgate de leads frios e integração com WhatsApp/Ana.
 
-## Build with Lovable
+Construído com [Lovable](https://lovable.dev), TanStack Start, React, TypeScript, Tailwind CSS e Supabase.
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+## Pré-requisitos
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- [Node.js](https://nodejs.org/) (ou [Bun](https://bun.sh/))
+- Conta e projeto no [Supabase](https://supabase.com/)
 
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Configuração
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
+cp .env.example .env
+```
+
+Preencha as variáveis no `.env` com os dados do seu projeto Supabase:
+
+```env
+SUPABASE_PROJECT_ID=
+SUPABASE_PUBLISHABLE_KEY=
+SUPABASE_URL=
+VITE_SUPABASE_PROJECT_ID=
+VITE_SUPABASE_PUBLISHABLE_KEY=
+VITE_SUPABASE_URL=
+```
+
+## Desenvolvimento
+
+```sh
 npm i
 npm run dev
 ```
 
-## Built with
+Com Bun:
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+```sh
+bun install
+bun run dev
+```
+
+## Scripts
+
+| Comando | Descrição |
+|---------|-----------|
+| `npm run dev` | Servidor de desenvolvimento |
+| `npm run build` | Build de produção |
+| `npm run preview` | Preview do build |
+| `npm run lint` | ESLint |
+| `npm run format` | Prettier |
+
+## Funcionalidades
+
+- **Dashboard** — métricas, SLA e visão de temperatura dos leads
+- **Fila** — atendimento em tempo real
+- **Leads** — listagem e detalhe por lead/telefone
+- **Importar** — carga de base (ex.: planilhas)
+- **Resgate** — reativação de leads frios
+- **Auth** — login via Supabase
+
+## Stack
+
+- TanStack Start / Router / Query
+- React 19 + TypeScript
+- Tailwind CSS + shadcn/ui
+- Supabase
