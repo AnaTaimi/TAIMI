@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX IF NOT EXISTS ana_atendimentos_ticket_id_key ON public.ana_atendimentos (ticket_id);

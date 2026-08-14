@@ -1,0 +1,1 @@
+ALTER TABLE public.ana_atendimentos ADD COLUMN IF NOT EXISTS alerta_reforco_em timestamptz;
